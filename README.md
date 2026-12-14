@@ -1,7 +1,7 @@
 My (fugly) Python solutions for AoC 2026.
 You have been warned.
 <img
-  src="/assets/santa-train-ride.webp"
+  src="/assets/aoctrain.gif"
   width="512"
   height="352"
   alt="Pixel Daniel wearing a Santa hat and riding a train"
